@@ -37174,6 +37174,7 @@
   "animenewsnetwork_id" : 4671,
   "anime-planet_id" : "cluster-edge",
   "anisearch_id" : 3034,
+  "imdb_id" : [ "tt0791204" ],
   "kitsu_id" : 50,
   "livechart_id" : 6279,
   "mal_id" : 69,
@@ -204181,7 +204182,7 @@
   "themoviedb_id" : {
     "tv" : 232865
   },
-  "tvdb_id" : 444823,
+  "tvdb_id" : 458472,
   "season" : {
     "tvdb" : 2,
     "tmdb" : 1
@@ -215274,17 +215275,6 @@
   "season" : {
     "tvdb" : 1,
     "tmdb" : 1
-  }
-}, {
-  "anidb_id" : 18239,
-  "imdb_id" : [ "tt0480489" ],
-  "themoviedb_id" : {
-    "tv" : 42671
-  },
-  "tvdb_id" : 75941,
-  "season" : {
-    "tvdb" : 0,
-    "tmdb" : 0
   }
 }, {
   "type" : "SPECIAL",
@@ -231771,6 +231761,7 @@
   "animenewsnetwork_id" : 37889,
   "anime-planet_id" : "kindergarten-wars",
   "anisearch_id" : 20960,
+  "imdb_id" : [ "tt42656759" ],
   "kitsu_id" : 50220,
   "livechart_id" : 13351,
   "mal_id" : 62613,
@@ -232831,6 +232822,7 @@
   "animenewsnetwork_id" : 38035,
   "anime-planet_id" : "now-that-we-draw",
   "anisearch_id" : 21021,
+  "imdb_id" : [ "tt48278179" ],
   "kitsu_id" : 50356,
   "livechart_id" : 13399,
   "mal_id" : 62989,
@@ -233146,9 +233138,13 @@
   "animenewsnetwork_id" : 38121,
   "anime-planet_id" : "saijaku-na-boku-wa-kabenuke-bugs-de-nariagaru-kabe-wo-surinuketara-shokai-clear-houshuu-wo-mugen-kaishuu-dekimashita",
   "anisearch_id" : 21095,
+  "imdb_id" : [ "tt48883549" ],
   "livechart_id" : 13422,
   "mal_id" : 63081,
   "simkl_id" : 2960894,
+  "themoviedb_id" : {
+    "tv" : 340401
+  },
   "tvdb_id" : 471495,
   "season" : {
     "tvdb" : 1
@@ -236419,6 +236415,7 @@
   "animenewsnetwork_id" : 39890,
   "anime-planet_id" : "dengeki-daisy",
   "anisearch_id" : 21730,
+  "imdb_id" : [ "tt48272557" ],
   "kitsu_id" : 50754,
   "livechart_id" : 13662,
   "mal_id" : 64374,

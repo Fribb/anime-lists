@@ -81305,16 +81305,6 @@
     "tmdb" : 1
   }
 }, {
-  "anidb_id" : 18239,
-  "themoviedb_id" : {
-    "tv" : 42671
-  },
-  "tvdb_id" : 75941,
-  "season" : {
-    "tvdb" : 0,
-    "tmdb" : 0
-  }
-}, {
   "anidb_id" : 18241,
   "themoviedb_id" : {
     "tv" : 208493
