@@ -527,7 +527,7 @@
   "name" : "Meitantei Conan Movie 11: Konpeki no Jolly Roger",
   "ids" : [ 2171 ]
 }, {
-  "name" : "Meitantei Conan: Sanjuugou Satsujin Jiken",
+  "name" : "Meitantei Conan: 30-gou Satsujin Jiken",
   "ids" : [ 217126 ]
 }, {
   "name" : "Meitantei Conan Movie 30: Futari no Sherlock",
@@ -5706,7 +5706,7 @@
   "ids" : [ 100297, 101877, 101878, 101879, 101880, 101881 ]
 }, {
   "name" : "Douluo Dalu",
-  "ids" : [ 101920, 103543, 129245, 129347, 129348, 129349, 129350, 129351, 129946, 134168, 137683, 137761, 141802, 145210, 146409, 149799, 152211, 152212, 152213, 153424, 153499, 154150, 155092, 155093, 155325, 157127, 163783, 163784, 163797, 163818, 163821, 163823, 163825, 165679, 165680, 185120, 185729, 195879, 198698, 206142, 206876, 215523 ]
+  "ids" : [ 101920, 103543, 129245, 129347, 129348, 129349, 129350, 129351, 129946, 134168, 137683, 137761, 141802, 145210, 146409, 149799, 152211, 152212, 152213, 153424, 153499, 154150, 155092, 155093, 155325, 157127, 163783, 163784, 163797, 163818, 163821, 163823, 163825, 165679, 165680, 185120, 185729, 195879, 198698, 206142, 206876, 215523, 220698 ]
 }, {
   "name" : "Kemurikusa (TV)",
   "ids" : [ 101123, 104156, 108937 ]
@@ -6217,6 +6217,9 @@
 }, {
   "name" : "Mukashi Keibanashi",
   "ids" : [ 138953, 138956 ]
+}, {
+  "name" : "The Elder Sister-Like One",
+  "ids" : [ 114441, 220955 ]
 }, {
   "name" : "Fumetsu no Anata e",
   "ids" : [ 114535, 138565, 162669 ]
@@ -6857,6 +6860,9 @@
   "name" : "Zombie Zombie Zombie",
   "ids" : [ 218801 ]
 }, {
+  "name" : "Datte Boku wa",
+  "ids" : [ 220813 ]
+}, {
   "name" : "Vivy: Fluorite Eye's Song",
   "ids" : [ 128546, 138345 ]
 }, {
@@ -6963,7 +6969,7 @@
   "ids" : [ 120218, 137757, 155222, 168131, 182562, 182563, 187594, 199363, 217628 ]
 }, {
   "name" : "Shiguang Dailiren",
-  "ids" : [ 126403, 136145, 136484, 138260, 140175, 170166, 191832, 210932 ]
+  "ids" : [ 126403, 136145, 136484, 138260, 140175, 170166, 191832, 210932, 220426 ]
 }, {
   "name" : "Liang Bu Yi",
   "ids" : [ 114114, 138351, 141877, 159751 ]
@@ -7794,7 +7800,7 @@
   "ids" : [ 137673, 198707 ]
 }, {
   "name" : "Tamon-kun Ima Docchi!?",
-  "ids" : [ 178005, 210068 ]
+  "ids" : [ 178005, 210068, 220127 ]
 }, {
   "name" : "Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha",
   "ids" : [ 178869, 198946 ]
@@ -7900,6 +7906,9 @@
 }, {
   "name" : "Sawaranaide Kotesashi-kun",
   "ids" : [ 187331, 199812 ]
+}, {
+  "name" : "Onegai AiPri",
+  "ids" : [ 206523, 220665 ]
 }, {
   "name" : "Mayonaka Heart Tune",
   "ids" : [ 187942, 209762 ]
@@ -8073,7 +8082,7 @@
   "ids" : [ 113335, 119822, 123348, 150909, 158562, 179867, 179868, 179869, 182434 ]
 }, {
   "name" : "A New Journey",
-  "ids" : [ 110291, 121956, 129628, 150623, 170658 ]
+  "ids" : [ 110291, 121956, 129628, 150623, 170658, 220741 ]
 }, {
   "name" : "A Si yu Xiao Lingdang",
   "ids" : [ 149074, 150580, 151634 ]
@@ -8143,6 +8152,9 @@
 }, {
   "name" : "Chong Qi Chengyin: Lu Shao de Xinjian Chong",
   "ids" : [ 131413, 131414 ]
+}, {
+  "name" : "CHOPPER's Season 2",
+  "ids" : [ 220687 ]
 }, {
   "name" : "Imaginary Express",
   "ids" : [ 126641, 141328, 145857, 185200, 189304 ]
@@ -8439,7 +8451,7 @@
   "ids" : [ 169522, 169758, 209474 ]
 }, {
   "name" : "Pickles",
-  "ids" : [ 220669 ]
+  "ids" : [ 220669, 220855 ]
 }, {
   "name" : "Pili Fantasy: War of Dragons",
   "ids" : [ 110619 ]
@@ -8483,9 +8495,6 @@
   "name" : "Shibou Yuugi de Meshi wo Kuu. (Zoku-hen)",
   "ids" : [ 220161 ]
 }, {
-  "name" : "Shiguang Dailiren III Part Two",
-  "ids" : [ 220426 ]
-}, {
   "name" : "Shouhu Lian Meng ROY6: Senlin Li de Minini",
   "ids" : [ 155200, 155201 ]
 }, {
@@ -8516,9 +8525,6 @@
   "name" : "Taiyou to Tsuki no Kodomo-tachi",
   "ids" : [ 118049, 145855 ]
 }, {
-  "name" : "Tamon-kun Ima Docchi!? 2nd Season",
-  "ids" : [ 220127 ]
-}, {
   "name" : "Taoqi Bao Ma Xiao Tiao",
   "ids" : [ 129472, 129473 ]
 }, {
@@ -8528,8 +8534,8 @@
   "name" : "Towa no Quon 1: Utakata no Kaben",
   "ids" : [ 10294, 10713, 10714, 10715, 10716, 10717 ]
 }, {
-  "name" : "Transformers: The Movie",
-  "ids" : [ 2265, 2268 ]
+  "name" : "Transformers: Generation 1",
+  "ids" : [ 2268 ]
 }, {
   "name" : "6800",
   "ids" : [ 6800 ]
@@ -8563,6 +8569,9 @@
 }, {
   "name" : "Xing Qia Meng Shao Nu: Hua Yu Bi Ji",
   "ids" : [ 176864, 195965, 195966 ]
+}, {
+  "name" : "Yami Shibai 18",
+  "ids" : [ 220875 ]
 }, {
   "name" : "Yamiyo no Jidaigeki",
   "ids" : [ 140020, 140022 ]

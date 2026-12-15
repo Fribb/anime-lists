@@ -669,7 +669,7 @@
   "ids" : [ 2533, 26314 ]
 }, {
   "name" : "Uchuu Senkan Yamato",
-  "ids" : [ 338, 1199, 1200, 2134, 3172, 3645, 3654, 3751, 3752, 3923, 8768, 13765, 13776, 14426, 14427, 14840, 15196, 15357, 15552, 16186, 16187, 18939, 24145, 24448, 25145, 31510, 40628 ]
+  "ids" : [ 338, 1199, 1200, 2134, 3172, 3645, 3654, 3751, 3752, 3923, 8768, 13765, 13776, 14426, 14427, 14840, 15196, 15357, 15552, 16186, 16187, 18939, 24145, 24448, 25145, 31510, 40628, 41495 ]
 }, {
   "name" : "Popolocrois Monogatari",
   "ids" : [ 1792, 2957 ]
@@ -1584,10 +1584,7 @@
   "ids" : [ 2375, 11504 ]
 }, {
   "name" : "Duel Masters",
-  "ids" : [ 3429, 4926, 7964, 7965, 7966, 11488, 11491, 11492, 11493, 11724, 12840, 14227, 15281, 16243, 16732, 17999, 18477, 19095, 20877, 22321, 23162, 23962, 25357, 26081, 28394, 32304, 33744, 35075, 40437 ]
-}, {
-  "name" : "Duel Masters LOST: Shitsuraku no Duel",
-  "ids" : [ 41203 ]
+  "ids" : [ 3429, 4926, 7964, 7965, 7966, 11488, 11491, 11492, 11493, 11724, 12840, 14227, 15281, 16243, 16732, 17999, 18477, 19095, 20877, 22321, 23162, 23962, 25357, 26081, 28394, 32304, 33744, 35075, 40437, 41203 ]
 }, {
   "name" : "Ohayou! Spank",
   "ids" : [ 1418, 7854 ]
@@ -2489,6 +2486,12 @@
   "name" : "Poppoya-san: Nonki Ekichou",
   "ids" : [ 4904, 4905 ]
 }, {
+  "name" : "Fuku-chan no Sensuikan",
+  "ids" : [ 41608 ]
+}, {
+  "name" : "2200",
+  "ids" : [ 2200 ]
+}, {
   "name" : "Nonsense Monogatari Dai 2-hen: Kaizokusen",
   "ids" : [ 4939, 4940 ]
 }, {
@@ -2831,6 +2834,9 @@
   "name" : "Pretty Rhythm: Aurora Dream",
   "ids" : [ 12432, 13988, 15094, 15887, 15888, 15916, 16617, 16674, 17553, 17699, 18074, 18090, 18731, 19018, 19329, 20580, 20902, 21194, 21793, 22936, 23131, 24049, 31828, 32693, 34032, 34885, 38080, 38338, 40202 ]
 }, {
+  "name" : "Onegai AiPri",
+  "ids" : [ 41559 ]
+}, {
   "name" : "Uta no☆Prince-sama♪ Maji Love 1000%",
   "ids" : [ 12509, 14884, 16143, 18173, 20471, 22916, 24200, 24998, 31111 ]
 }, {
@@ -3167,6 +3173,9 @@
   "name" : "Shingeki no Kyojin",
   "ids" : [ 14950, 16233, 16234, 16278, 16681, 17449, 17609, 19819, 20508, 20810, 21812, 22277, 23718, 24648, 25492, 32705, 32706, 33310 ]
 }, {
+  "name" : "Eiga Crayon Shin-chan: Chichin O-Puipui! Mahō no AhoNewWorld",
+  "ids" : [ 41698 ]
+}, {
   "name" : "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei The Animation",
   "ids" : [ 14960, 18159, 18272, 20490, 20491 ]
 }, {
@@ -3443,6 +3452,9 @@
   "name" : "Kaitou Joker",
   "ids" : [ 16151, 16653, 17998, 18716 ]
 }, {
+  "name" : "Yamishibai: Japanese Ghost Stories",
+  "ids" : [ 41675 ]
+}, {
   "name" : "Akatsuki no Yona",
   "ids" : [ 16154, 23375 ]
 }, {
@@ -3498,10 +3510,7 @@
   "ids" : [ 16839, 20369, 23822, 25050, 26726, 26727, 32119, 40996 ]
 }, {
   "name" : "Shokugeki no Souma",
-  "ids" : [ 16344, 17483, 18112, 18937, 18938, 19807, 20599, 20638, 22395, 23036 ]
-}, {
-  "name" : "Shokugeki no Sōma: Erina's Summer Vacation",
-  "ids" : [ 41314 ]
+  "ids" : [ 16344, 17483, 18112, 18937, 18938, 19807, 20599, 20638, 22395, 23036, 41314 ]
 }, {
   "name" : "Go! Princess Precure",
   "ids" : [ 16590, 17361 ]
@@ -5294,6 +5303,9 @@
   "name" : "Bible Black",
   "ids" : [ 390, 4030, 4385, 6308 ]
 }, {
+  "name" : "Biohazard: Fragments",
+  "ids" : [ 41668 ]
+}, {
   "name" : "Boin",
   "ids" : [ 6623, 9301 ]
 }, {
@@ -5320,6 +5332,9 @@
 }, {
   "name" : "Court no Naka no Tenshi-tachi",
   "ids" : [ 273, 7049 ]
+}, {
+  "name" : "Cyberpunk: Night City Stories",
+  "ids" : [ 41674 ]
 }, {
   "name" : "Cynical Hysterie Hour: Trip Coaster",
   "ids" : [ 9082, 9083, 9084, 9085 ]
@@ -5513,9 +5528,6 @@
   "name" : "Nintama Rantarou: 100% Yuuki! Dokutake Dejiro wo Yattsukero no Dan",
   "ids" : [ 25493 ]
 }, {
-  "name" : "Onegai AiPri",
-  "ids" : [ 41559 ]
-}, {
   "name" : "Oni Chichi",
   "ids" : [ 11298, 11805, 12565, 13929, 24033 ]
 }, {
@@ -5581,9 +5593,6 @@
 }, {
   "name" : "Soukan Yuugi",
   "ids" : [ 8238, 11361 ]
-}, {
-  "name" : "Uchū Senkan Yamato Kanketsu-hen Zero Mugen Kōro",
-  "ids" : [ 41495 ]
 }, {
   "name" : "SpoGomi: World Cup Exhibition Match-hen",
   "ids" : [ 25428, 28601 ]

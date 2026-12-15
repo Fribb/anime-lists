@@ -452,9 +452,6 @@
   "name" : "Nurse Witch Komugi-chan Magikarte",
   "ids" : [ 36307, 40711, 41276, 531452 ]
 }, {
-  "name" : "Meitantei Conan Movie 30: Futari no Sherlock",
-  "ids" : [ 3357070 ]
-}, {
   "name" : "Lupin III vs. Meitantei Conan",
   "ids" : [ 37827, 45584 ]
 }, {
@@ -735,7 +732,7 @@
   "ids" : [ 2367302 ]
 }, {
   "name" : "Bakuten Shoot Beyblade the Movie: Gekitou!! Takao vs. Daichi",
-  "ids" : [ 37917, 38686, 39425, 39767, 39834, 40734, 41116, 41726, 503488, 643271, 659447, 764349, 1043307, 1297961, 1566133, 2249414, 2679342, 3111072 ]
+  "ids" : [ 37917, 38686, 39425, 39767, 39834, 40734, 41116, 41726, 503488, 643271, 659447, 764349, 1043307, 1297961, 1566133, 2249414, 2679342, 3111072, 3366416 ]
 }, {
   "name" : "Ikkitousen",
   "ids" : [ 37300, 37907, 38107, 39193, 41162, 413922, 921303, 1678259 ]
@@ -2907,7 +2904,7 @@
   "ids" : [ 37497, 41627 ]
 }, {
   "name" : "Hidan no Aria",
-  "ids" : [ 41651, 451094 ]
+  "ids" : [ 41651, 451094, 3347278 ]
 }, {
   "name" : "Oretachi ni Tsubasa wa Nai: Hadairo Ritsu Kyuuwari Zou!?",
   "ids" : [ 38178, 40496 ]
@@ -4038,7 +4035,7 @@
   "ids" : [ 543938, 694187 ]
 }, {
   "name" : "Yes! BanG_Dream!",
-  "ids" : [ 543940, 623991, 642363, 810067, 820073, 820077, 820079, 1066343, 1202091, 1225281, 1299463, 1329015, 1485455, 1519483, 1625667, 1650777, 1863750, 1923554, 2138098, 2255418, 2735476, 2796460, 2875716, 2991028, 3357068 ]
+  "ids" : [ 543940, 623991, 642363, 810067, 820073, 820077, 820079, 1066343, 1202091, 1225281, 1299463, 1329015, 1485455, 1519483, 1625667, 1650777, 1863750, 1923554, 2138098, 2255418, 2735476, 2796460, 2875716, 2991028, 3345000, 3357068 ]
 }, {
   "name" : "Saga-ken wo Meguru Animation",
   "ids" : [ 546044, 656395 ]
@@ -4569,7 +4566,7 @@
   "ids" : [ 750421, 878169, 2850538, 3241598 ]
 }, {
   "name" : "Doupo Cangqiong",
-  "ids" : [ 769063, 773451, 1083123, 1083125, 1213055, 1580703, 1957748 ]
+  "ids" : [ 769063, 773451, 1079839, 1083123, 1083125, 1213055, 1580703, 1782480, 1957748, 1972214, 3348490 ]
 }, {
   "name" : "Shaonian Jinyiwei",
   "ids" : [ 763931, 767529 ]
@@ -4766,6 +4763,9 @@
   "name" : "Shouwang Zhengfeng",
   "ids" : [ 1329865, 1330685 ]
 }, {
+  "name" : "Xiao Lu He Xiao Lan",
+  "ids" : [ 901525, 3105340, 3105342, 3105344, 3105346 ]
+}, {
   "name" : "Xi Xing Ji",
   "ids" : [ 901527, 1148087, 1702543, 1702545, 1928826, 2319310, 2319312, 2319314, 2319316, 2391866, 2801632, 2952442, 3279652 ]
 }, {
@@ -4920,7 +4920,10 @@
   "ids" : [ 1162109, 1162111 ]
 }, {
   "name" : "Luo Xiaohei Zhanji",
-  "ids" : [ 1199589, 1200823, 1730815, 2958138, 3312094 ]
+  "ids" : [ 1199589, 1730815, 2958138, 3312094 ]
+}, {
+  "name" : "1200823",
+  "ids" : [ 1200823 ]
 }, {
   "name" : "Weiqi Shaonian",
   "ids" : [ 1079821, 1079823 ]
@@ -4936,9 +4939,6 @@
 }, {
   "name" : "Xie Wang Zhui Qi",
   "ids" : [ 1079825, 1503677, 1826980 ]
-}, {
-  "name" : "Doupo Cangqiong Special 2: Sha Zhi Lan Ge",
-  "ids" : [ 1079839, 1782480, 1972214, 3348490 ]
 }, {
   "name" : "Bai She: Yuanqi",
   "ids" : [ 1079841, 1728865, 2672494 ]
@@ -6134,12 +6134,6 @@
   "name" : "Wuhang Zhanshen",
   "ids" : [ 2601806, 2602620 ]
 }, {
-  "name" : "Xiao Lu He Xiao Lan II: Mo Wang Pian",
-  "ids" : [ 3105340, 3105342, 3105344, 3105346 ]
-}, {
-  "name" : "901525",
-  "ids" : [ 901525 ]
-}, {
   "name" : "Kanchigai no Atelier Meister: Eiyuu Party no Moto Zatsuyougakari ga, Jitsu wa Sentou Igai ga SSS Rank Datta to Iu Yoku Aru Hanashi",
   "ids" : [ 2612238, 2932226 ]
 }, {
@@ -6338,6 +6332,9 @@
   "name" : "1190969",
   "ids" : [ 1190969 ]
 }, {
+  "name" : "CHOPPER's",
+  "ids" : [ 2985082, 3362210 ]
+}, {
   "name" : "Omae wa Mada Gunma wo Shiranai: Reiwa-ban",
   "ids" : [ 2990898 ]
 }, {
@@ -6419,17 +6416,17 @@
   "name" : "Chiring Chiring Secret Jouju",
   "ids" : [ 3322370, 3322372 ]
 }, {
+  "name" : "Secret Jouju: Byeol-ui Boseog",
+  "ids" : [ 3322374, 3367854 ]
+}, {
   "name" : "Ai Shimai: Futari no Kajitsu",
   "ids" : [ 872889, 872891 ]
 }, {
-  "name" : "Bang Dream! Yumemita (Shinsaku Animation)",
-  "ids" : [ 3345000 ]
-}, {
-  "name" : "Hidan no Aria: Corto",
-  "ids" : [ 3347278 ]
-}, {
   "name" : "The Ruins of Kunlun Linglong",
   "ids" : [ 3359134, 3359138 ]
+}, {
+  "name" : "Ling Long: Luozi Wu Hui",
+  "ids" : [ 3363274 ]
 }, {
   "name" : "Ra/Radio Noise * Planet",
   "ids" : [ 3268352 ]
@@ -6440,6 +6437,15 @@
   "name" : "Rainbow Crew",
   "ids" : [ 3318656, 3318658, 3318660 ]
 }, {
+  "name" : "Rakshasa Street 5",
+  "ids" : [ 3369048 ]
+}, {
   "name" : "Wan Jie Zhizun",
   "ids" : [ 3357074, 3357076 ]
+}, {
+  "name" : "Takopii no Genzai: Arigatou, Mata Ashita",
+  "ids" : [ 3362212 ]
+}, {
+  "name" : "2656626",
+  "ids" : [ 2656626 ]
 } ]

@@ -5220,7 +5220,7 @@
   "ids" : [ 3458, 9887 ]
 }, {
   "name" : "Cike Wu Liuqi",
-  "ids" : [ 9787, 10083, 10299, 11944 ]
+  "ids" : [ 9787, 10083, 10299, 11944, 13973 ]
 }, {
   "name" : "Bokutachi wa Benkyou ga Dekinai",
   "ids" : [ 3463, 9439, 9483, 9624 ]
@@ -7220,6 +7220,9 @@
   "name" : "Oshiri Tantei 10th Season",
   "ids" : [ 13380 ]
 }, {
+  "name" : "BanG Dream! Yume∞Mita (Shinsaku Animation)",
+  "ids" : [ 13940 ]
+}, {
   "name" : "5-Okunen Button",
   "ids" : [ 11254, 12841 ]
 }, {
@@ -7229,8 +7232,8 @@
   "name" : "BanG Dream! It's MyGO!!!!! Movie",
   "ids" : [ 12486 ]
 }, {
-  "name" : "BanG Dream! YUME∞MITA (New Anime)",
-  "ids" : [ 13940 ]
+  "name" : "Biohazard: Fragments",
+  "ids" : [ 13979 ]
 }, {
   "name" : "Bishoujo Senshi Sailor Moon Eternal Movie 2",
   "ids" : [ 2768 ]
@@ -7295,6 +7298,9 @@
   "name" : "Code Geass: Hangyaku no Lelouch Picture Drama - Kiseki no Anniversary",
   "ids" : [ 11535 ]
 }, {
+  "name" : "Crayon Shin-Chan Movie 34: Chichin wo Puipui! Mahou no Ahou New World",
+  "ids" : [ 13989 ]
+}, {
   "name" : "Detective Conan OVA 13",
   "ids" : [ 1410 ]
 }, {
@@ -7352,6 +7358,12 @@
   "name" : "Dual Shadow ~Precure Villain Heroines~",
   "ids" : [ 13875 ]
 }, {
+  "name" : "Elfen Lied: Tooriame nite Arui wa, Shoujo wa Ikani Shite Sono Shinjou ni Itatta ka? - Regenschauer",
+  "ids" : [ 3669 ]
+}, {
+  "name" : "3582",
+  "ids" : [ 3582 ]
+}, {
   "name" : "Fangkemeng: Bu Yuan Zhi Dao de Fangxing Baokemeng?!",
   "ids" : [ 12112 ]
 }, {
@@ -7393,6 +7405,9 @@
 }, {
   "name" : "Girls und Panzer: Ribbon no Musha",
   "ids" : [ 13553 ]
+}, {
+  "name" : "The Horrors' Horror Home",
+  "ids" : [ 13980, 13981, 13982, 13983, 13984, 13988 ]
 }, {
   "name" : "Golden Douga Gekijou",
   "ids" : [ 4738 ]
@@ -7834,6 +7849,9 @@
 }, {
   "name" : "WAVE!! Surfing Yappe!! Movie 1",
   "ids" : [ 9566, 9906, 9907, 10234 ]
+}, {
+  "name" : "Yami Shibai 18",
+  "ids" : [ 13985 ]
 }, {
   "name" : "Yubisaki kara Honki no Netsujou: Osananajimi wa Shouboushi",
   "ids" : [ 9449, 10362 ]
