@@ -11307,7 +11307,11 @@
     "tmdb" : 0
   }
 }, {
-  "anidb_id" : 1422
+  "anidb_id" : 1422,
+  "imdb_id" : [ "tt2145148" ],
+  "themoviedb_id" : {
+    "movie" : [ 170807 ]
+  }
 }, {
   "anidb_id" : 1423
 }, {
@@ -13356,7 +13360,11 @@
     "tmdb" : 0
   }
 }, {
-  "anidb_id" : 1736
+  "anidb_id" : 1736,
+  "imdb_id" : [ "tt1951186" ],
+  "themoviedb_id" : {
+    "movie" : [ 336044 ]
+  }
 }, {
   "anidb_id" : 1737,
   "themoviedb_id" : {
@@ -24752,7 +24760,11 @@
 }, {
   "anidb_id" : 4258
 }, {
-  "anidb_id" : 4259
+  "anidb_id" : 4259,
+  "imdb_id" : [ "tt14029862" ],
+  "themoviedb_id" : {
+    "movie" : [ 1029836 ]
+  }
 }, {
   "anidb_id" : 4260,
   "themoviedb_id" : {
@@ -28724,7 +28736,11 @@
     "tmdb" : 1
   }
 }, {
-  "anidb_id" : 5214
+  "anidb_id" : 5214,
+  "imdb_id" : [ "tt6527848" ],
+  "themoviedb_id" : {
+    "movie" : [ 170808 ]
+  }
 }, {
   "anidb_id" : 5215
 }, {
@@ -37384,6 +37400,12 @@
     "tmdb" : 1
   }
 }, {
+  "anidb_id" : 7406,
+  "imdb_id" : [ "tt8351268" ],
+  "themoviedb_id" : {
+    "movie" : [ 802060 ]
+  }
+}, {
   "anidb_id" : 7408,
   "imdb_id" : [ "tt1726286" ],
   "themoviedb_id" : {
@@ -39706,6 +39728,12 @@
   "season" : {
     "tvdb" : 1,
     "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 7935,
+  "imdb_id" : [ "tt14069012" ],
+  "themoviedb_id" : {
+    "movie" : [ 578374 ]
   }
 }, {
   "anidb_id" : 7937
@@ -81111,6 +81139,16 @@
     "tmdb" : 12
   }
 }, {
+  "anidb_id" : 18207,
+  "themoviedb_id" : {
+    "tv" : 118821
+  },
+  "tvdb_id" : 398193,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 18208,
   "themoviedb_id" : {
     "tv" : 335194
@@ -83991,6 +84029,16 @@
     "tmdb" : 2
   }
 }, {
+  "anidb_id" : 18876,
+  "themoviedb_id" : {
+    "tv" : 229676
+  },
+  "tvdb_id" : 417147,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 18879,
   "themoviedb_id" : {
     "tv" : 278816
@@ -84912,6 +84960,12 @@
     "tmdb" : 1
   }
 }, {
+  "anidb_id" : 19111,
+  "imdb_id" : [ "tt36592916" ],
+  "themoviedb_id" : {
+    "movie" : [ 1419053 ]
+  }
+}, {
   "anidb_id" : 19116,
   "themoviedb_id" : {
     "tv" : 289217
@@ -85391,6 +85445,16 @@
     "tmdb" : 1
   }
 }, {
+  "anidb_id" : 19238,
+  "themoviedb_id" : {
+    "tv" : 258994
+  },
+  "tvdb_id" : 449988,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 19242,
   "themoviedb_id" : {
     "tv" : 65942
@@ -85717,6 +85781,12 @@
   "imdb_id" : [ "tt36757407" ],
   "themoviedb_id" : {
     "movie" : [ 1474048 ]
+  }
+}, {
+  "anidb_id" : 19344,
+  "imdb_id" : [ "tt37061307" ],
+  "themoviedb_id" : {
+    "movie" : [ 1484833 ]
   }
 }, {
   "anidb_id" : 19346,
@@ -87162,6 +87232,16 @@
     "tvdb" : 1
   }
 }, {
+  "anidb_id" : 19775,
+  "themoviedb_id" : {
+    "tv" : 207332
+  },
+  "tvdb_id" : 423732,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 19777,
   "themoviedb_id" : {
     "tv" : 280042
@@ -87210,6 +87290,20 @@
   "season" : {
     "tvdb" : 1,
     "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 19799,
+  "themoviedb_id" : {
+    "tv" : 63926
+  },
+  "tvdb_id" : 293088,
+  "season" : {
+    "tvdb" : 3,
+    "tmdb" : 3
+  },
+  "episode_offset" : {
+    "tvdb" : 12,
+    "tmdb" : 12
   }
 }, {
   "anidb_id" : 19807,
@@ -87312,6 +87406,12 @@
   "tvdb_id" : 472690,
   "season" : {
     "tvdb" : 1
+  }
+}, {
+  "anidb_id" : 19829,
+  "imdb_id" : [ "tt39335288" ],
+  "themoviedb_id" : {
+    "movie" : [ 1614539 ]
   }
 }, {
   "anidb_id" : 19831,
@@ -87694,6 +87794,16 @@
     "tmdb" : 1
   }
 }, {
+  "anidb_id" : 19958,
+  "themoviedb_id" : {
+    "tv" : 317269
+  },
+  "tvdb_id" : 475721,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
   "anidb_id" : 19961,
   "themoviedb_id" : {
     "tv" : 254492
@@ -87777,6 +87887,16 @@
     "tmdb" : 2
   }
 }, {
+  "anidb_id" : 19980,
+  "themoviedb_id" : {
+    "tv" : 208493
+  },
+  "tvdb_id" : 423653,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 19981,
   "tvdb_id" : 473974,
   "season" : {
@@ -87840,6 +87960,12 @@
   "season" : {
     "tvdb" : 1,
     "tmdb" : 1
+  }
+}, {
+  "anidb_id" : 20023,
+  "imdb_id" : [ "tt42186253" ],
+  "themoviedb_id" : {
+    "movie" : [ 1679730 ]
   }
 }, {
   "anidb_id" : 20027,
@@ -88026,6 +88152,16 @@
     "tmdb" : 1
   }
 }, {
+  "anidb_id" : 20126,
+  "themoviedb_id" : {
+    "tv" : 337733
+  },
+  "tvdb_id" : 479650,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
   "anidb_id" : 20128,
   "themoviedb_id" : {
     "tv" : 326471
@@ -88087,6 +88223,16 @@
     "tmdb" : 2
   }
 }, {
+  "anidb_id" : 20150,
+  "themoviedb_id" : {
+    "tv" : 301944
+  },
+  "tvdb_id" : 468734,
+  "season" : {
+    "tvdb" : 2,
+    "tmdb" : 2
+  }
+}, {
   "anidb_id" : 20156,
   "themoviedb_id" : {
     "tv" : 289324
@@ -88115,6 +88261,16 @@
   "season" : {
     "tvdb" : 2,
     "tmdb" : 2
+  }
+}, {
+  "anidb_id" : 20170,
+  "themoviedb_id" : {
+    "tv" : 327489
+  },
+  "tvdb_id" : 479947,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
   }
 }, {
   "anidb_id" : 20180,
@@ -88150,6 +88306,31 @@
     "tmdb" : 13
   }
 }, {
+  "anidb_id" : 20241,
+  "imdb_id" : [ "tt43677790" ],
+  "themoviedb_id" : {
+    "tv" : 65930
+  },
+  "tvdb_id" : 305074,
+  "season" : {
+    "tvdb" : 0,
+    "tmdb" : 0
+  },
+  "episode_offset" : {
+    "tvdb" : 23,
+    "tmdb" : 18
+  }
+}, {
+  "anidb_id" : 20345,
+  "themoviedb_id" : {
+    "tv" : 334591
+  },
+  "tvdb_id" : 482319,
+  "season" : {
+    "tvdb" : 1,
+    "tmdb" : 1
+  }
+}, {
   "anidb_id" : 20348,
   "themoviedb_id" : {
     "tv" : 205493
@@ -88158,6 +88339,19 @@
   "season" : {
     "tvdb" : 5,
     "tmdb" : 3
+  }
+}, {
+  "anidb_id" : 20414,
+  "imdb_id" : [ "tt46656123" ],
+  "themoviedb_id" : {
+    "movie" : [ 1777750 ]
+  },
+  "tvdb_id" : 72454,
+  "season" : {
+    "tvdb" : 0
+  },
+  "episode_offset" : {
+    "tvdb" : 84
   }
 }, {
   "anidb_id" : 20417,
